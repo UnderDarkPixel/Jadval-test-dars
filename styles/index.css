@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: radial-gradient(circle, #0f2027, #203a43, #2c5364);
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th {
+    border: 3px solid blue;
+    color: white;
+    padding: 0 3px 0 3px;
+    text-align: start;
+    width: 100px;
+    background-color: rgb(102, 102, 243);
+}
+
+td {
+    border: 3px solid blue;
+    padding: 0 3px 0 3px;
+    text-align: start;
+    background-color: rgb(41, 41, 105);
+    color: white;
+}
+
+.No {
+    width: 15px;
+    text-align: center;
+}
+
+#White {
+    color: white; 
+}
+
+#Black {
+    color: black; 
+}
+
+#Yellow {
+    color: yellow; 
+}
+
+.Red {
+    color: red;
+}
+
+.Green {
+    color: green;
+}
+
+.Blue {
+    color: Blue;
+}
+
+#Orange {
+    color: orange;
+}
+
+#Purple {
+    color: purple;
+}
+
+th:hover {
+    background-color:  rgb(51, 51, 211);;
+}
+
+td:hover {
+    background-color:  rgb(51, 211, 59);;
+}
